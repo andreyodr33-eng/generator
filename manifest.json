@@ -3,7 +3,7 @@
   "short_name": "QRGen",
   "start_url": "/generator/",
   "display": "standalone",
-  "background_color": "#f5f5f5",
+  "background_color": "#111111",
   "theme_color": "#111111",
   "icons": [
     {
